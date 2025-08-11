@@ -10,5 +10,3 @@ Admin paneli (kitob qo'shish/o'chirish)
 Kitoblar rasmlari bilan ko'rsatish
 
 Foydalanuvchi tili sozlamalari
-
-@x771_book_shop_bot
